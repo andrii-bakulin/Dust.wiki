@@ -6,7 +6,8 @@
   - Control structures should use curly braces (`SonarCSharp_S121`)
   - Sections of code should not be commented out (`SonarCSharp_S125`)
   - "out" and "ref" parameters should not be used (`SonarCSharp_S3874`)
-  - Unused assignments should be removed (`SonarCSharp_S1854 `)
+  - Unused assignments should be removed (`SonarCSharp_S1854`)
+  - Parameters should be passed in the correct order (`SonarCSharp_S2234`)
 
 
 ### Ignore files & folders:
