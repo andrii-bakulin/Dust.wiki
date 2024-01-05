@@ -8,6 +8,7 @@
   - "out" and "ref" parameters should not be used (`SonarCSharp_S3874`)
   - Unused assignments should be removed (`SonarCSharp_S1854`)
   - Parameters should be passed in the correct order (`SonarCSharp_S2234`)
+  - Redundant modifiers should not be used (`SonarCSharp_S2333`)
 
 
 ### Ignore files & folders:
